@@ -1,0 +1,19 @@
+2026-07-05
+
+Backend
+
+Added CoaGenerationService
+
+Added CertificateOfAnalysis entity
+
+Added QR payload
+
+Fixed branch validation
+
+Frontend
+
+Added CoaPreviewPage
+
+Added ActionGuard
+
+Fixed PDF download
